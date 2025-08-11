@@ -1,0 +1,9 @@
+# Zola configuration - edit base_url before deploy
+title = "Claiton"
+base_url = "https://claiton.cc/"
+compile_sass = true
+build_search_index = true
+theme = "biscoito-clone"
+# Language and taxonomies
+language = "pt-BR"
+paginate_by = 10
